@@ -1,6 +1,6 @@
 # secure-terraform
 
-[![terraform](https://github.com/javierafloresgarcia20-png/secure-terraform/actions/workflows/terraform.yml/badge.svg?branch=main)](https://github.com/javierafloresgarcia20-png/secure-terraform/actions/workflows/terraform.yml)
+[![terraform](https://github.com/javierafloresgarcia/secure-terraform/actions/workflows/terraform.yml/badge.svg?branch=main)](https://github.com/javierafloresgarcia/secure-terraform/actions/workflows/terraform.yml)
 
 A pipeline that scans Terraform before it merges, then deploys to Azure after I approve it. No Azure password is stored in GitHub.
 
@@ -26,7 +26,7 @@ Pull requests can't log in to Azure. Only the `main` branch and the `azure-lab` 
 
 ## Proof it blocks bad code
 
-In [pull request #2](https://github.com/javierafloresgarcia20-png/secure-terraform/pull/2) I opened SSH to the whole internet on purpose. The IaC scan failed and the merge was blocked. The real rule only allows SSH from Azure's `VirtualNetwork` tag.
+In [pull request #2](https://github.com/javierafloresgarcia/secure-terraform/pull/2) I opened SSH to the whole internet on purpose. The IaC scan failed and the merge was blocked. The real rule only allows SSH from Azure's `VirtualNetwork` tag.
 
 ![The IaC scan failing while the other two checks pass](docs/blocked.png)
 
