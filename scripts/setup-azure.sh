@@ -3,7 +3,7 @@
 # It creates no passwords: GitHub logs in with short-lived tokens.
 set -euo pipefail
 
-REPO="javierafloresgarcia20-png/secure-terraform"
+REPO="javierafloresgarcia/secure-terraform"
 LOCATION="westus2"
 APP_NAME="gh-secure-terraform"
 LAB_RG="rg-devsecops-lab"
